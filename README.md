@@ -1,8 +1,10 @@
 # 🧠 MindTube AI: YouTube Video &rarr; Structured Notes & AI Chat Assistant
 
+🚀 **Live Demo:** [Launch MindTube AI](https://mindtube-ai-9h5gyqxytjzf82gjviotol.streamlit.app/)
+
 MindTube AI is a Generative AI application that transforms any educational or informational YouTube video into comprehensive, beautifully structured study notes, provides an intelligent RAG-grounded conversational AI tutor scoped to the video, generates interactive knowledge-check quizzes (MCQs), and allows seamless exporting to PDF, DOCX (Word), and TXT formats.
 
----
+------
 
 ## 🌟 Key Features
 
